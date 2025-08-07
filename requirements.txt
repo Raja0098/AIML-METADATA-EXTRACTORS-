@@ -1,0 +1,8 @@
+fastapi[all] 
+python-multipart
+pandas 
+python-docx 
+Pillow 
+google-generativeai
+uvicorn
+Levenshtein
