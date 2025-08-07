@@ -35,11 +35,6 @@ For each test document, the system builds a custom prompt including:
 
 The Gemini model processes the full context and returns a structured JSON containing the extracted metadata.
 
-This approach is:
-- Ideal for **low-data scenarios**
-- Highly **template-agnostic**
-- Supports **multimodal inputs** (text and images)
-
 ---
 
 ## 🛠️ 3. How to Run the System
